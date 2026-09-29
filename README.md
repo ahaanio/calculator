@@ -1,2 +1,2 @@
 # calculator2
-Simple Tkinter calculator.
+Simple Tkinter calculator for Macbook
